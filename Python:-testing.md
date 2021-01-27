@@ -5,4 +5,4 @@
 4. Google the error, and see what comes up. Try out at least one thing based on your initial conclusion, and if you are still not able to get past it, email me with a screenshot of your error and all the prints you are getting. 
 
 ### Code runs, but it's so slow, how do I know where I can improve? 
-It's time to use profilers. Write a test_function, import cProfile and cProfile.run('test_function()'). If it throws read errors, change your paths to absolute paths from relative paths. 
+It's time to use profilers. Write a test_function, import cProfile and cProfile.run('test_function()'). If it throws read errors, change your paths to absolute paths from relative paths. Read the log ;) 
