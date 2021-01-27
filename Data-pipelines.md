@@ -1,0 +1,2 @@
+### the train / test data is so huge. GPU is not holding it / code is too slow to load it. 
+The best solution is to create iterators on the pickles. Each pickle is small enough to be held in memory. But, please design the iterator first, make sure that your base class is generic enough that can be extended to data processing and vectorization. 
