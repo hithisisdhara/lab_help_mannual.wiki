@@ -6,3 +6,9 @@
 
 ### Code runs, but it's so slow, how do I know where I can improve? 
 It's time to use profilers. Write a test_function, import cProfile and cProfile.run('test_function()'). If it throws read errors, change your paths to absolute paths from relative paths. Read the log ;) 
+
+### How do I make the code failproof? 
+Loll there is no such thing as failproof code, but its a good idea to start out a test class/file along with the development. It's easy to unit test as you go.
+
+### What testing modules do we use? 
+we usually want to do qualitative testing, so we write our own test functions, and after that, knock yourself out with whatever you are most comfortable with!  
