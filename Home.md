@@ -1,6 +1,6 @@
 # Python: variables and methods
 ### How do I display what a class/function does, and its usage? 
-try print(cfname.\__doc__). This will print the comments I wrote in the code header. 
+try print(cfname.\__doc__). This will print the comments I wrote in the code header. and yes, \__doc__ is different than \__str__ is different than \__repr__. Plz read the inbuilt functions in python. 
 ### How do I list all the class variables and methods? 
 use dir(\<instence_name>) "Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object." If you want stuff that is declared just by this class, do a help(\<instance_name>) 
 ### when do I use dir(\<var_name>) vs vars(\<var_name>)....
