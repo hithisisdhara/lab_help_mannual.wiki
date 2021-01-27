@@ -9,3 +9,7 @@ ps = getattr(c, "print_special") # alias for this function <br>
 or, if you are wanting to use it inside ClassName definition, then ps = getattr(self, "print_special") <br>
 Now, you can use ps(<args>) :) 
 
+### how do I declare/set a class variable that takes int/ any other 'pass by value' value, where I get the variable name as a string? 
+Again, when you have a variable that is passed by value, getattr('variablename') gives you the value of that variable, instead of the pointer. Unfortunately, for these variables, the only way to grab them / reset them / declare them is with executing declarative statements. So, you will need to make a system call with "exec" to execute the assignment. <br>
+Eg, for an iterator class CIter, you want to load left feature vectors for training, as a variable name = 'left_feature_vectors'. Then, <br>
+exec(f'self.{name} = getattr(functname_that_gets_features)("train","vectors")') would do the trick. 
