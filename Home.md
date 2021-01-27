@@ -1,6 +1,6 @@
 # Python: variables and methods 
 ### How do I list all the class variables and methods? 
-use dir(\<instence_name>) "Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object."
+use dir(\<instence_name>) "Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object." If you want stuff that is declared just by this class, do a help(\<instance_name>) 
 ### when do I use dir(\<var_name>) vs vars(\<var_name>)....
 "dir" just returns the keys of the \__dict__, whereas "vars" returns keys and values both. <br> Also, 
 Plz refer to the inbuilt python functions, we use them everywhere: https://docs.python.org/3/library/functions.html
