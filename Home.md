@@ -1,7 +1,8 @@
 # Python: class variables and methods 
 ### How do I list all the class variables and methods? 
 use dir(<instence_name>) "Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object."
-### when do I use dir(<var_name>) vs dict(<var name>)....
+### when do I use dir(<var_name>) vs vars(<var name>)....
+"dir" just returns the keys of the __dict__, whereas "vars" returns keys and values both. <br> Also, 
 Plz refer to the inbuilt python functions, we use them everywhere: https://docs.python.org/3/library/functions.html
 ### how do I get a class function for one of its instances/inside another class function that is named as a string / and passed inside?
 Python has two ways of passing variables: by value and by pointers. Methods are passed by pointers. Hence, you can grab them by "attr" ;) https://docs.python.org/3/library/functions.html#getattr <br>
