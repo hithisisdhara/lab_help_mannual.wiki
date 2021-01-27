@@ -1,4 +1,4 @@
-# Python: class variables and methods 
+# Python: variables and methods 
 ### How do I list all the class variables and methods? 
 use dir(\<instence_name>) "Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object."
 ### when do I use dir(\<var_name>) vs vars(\<var_name>)....
