@@ -17,3 +17,6 @@ Now, you can use ps(\<args>) :)
 Again, when you have a variable that is passed by value, getattr('variablename') gives you the value of that variable, instead of the pointer. Unfortunately, for these variables, the only way to grab them / reset them / declare them is by executing declarative statements. So, you will need to make a system call with "exec" to execute the assignment. <br>
 Eg, for an iterator class, you want to load left feature vectors for training, as a variable, name = 'left_feature_vectors'. Then, inside the class, declare a method that does the following <br>
 exec(f'self.{name} = getattr(functname_that_gets_features)("train","vectors")') 
+### I am dealing with a method that is dynamically set as one of the class methods that I don't know which, and I do not know what input parameters it takes. how do I find out? 
+use inspect. https://docs.python.org/3/library/inspect.html <br> 
+If you just want the params list printed, use inspect.getargspec(method)
